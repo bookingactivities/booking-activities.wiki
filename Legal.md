@@ -1,1 +1,1 @@
-We are using BrowserStack to test on iOS and macOS devices [https://booking-activities.fr/wp-content/uploads/browserstack-logo.png](BrowserStack)
+We are using BrowserStack to test on iOS and macOS devices ![BrowserStack](https://booking-activities.fr/wp-content/uploads/browserstack-logo.png)
