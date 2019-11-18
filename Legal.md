@@ -1,0 +1,1 @@
+We are using ![Browserstack](https://booking-activities.fr/wp-content/uploads/browserstack-logo.png) to test on iOS and macOS devices.
